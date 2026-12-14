@@ -19,13 +19,13 @@ importers:
         version: 2.1.9
       '@fontsource/bubbler-one':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       '@fontsource/fira-code':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       '@fontsource/ibm-plex-sans':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.1
       '@iconify-json/fa-brands':
         specifier: ^1.2.2
         version: 1.2.2
@@ -656,14 +656,14 @@ packages:
   '@fastify/busboy@3.2.2':
     resolution: {integrity: sha512-yXSS27qPExaXeuLvMRMXOLtpipzfQYNjG3FkunDWKGfMYjKuhFXko9CVzqxm8jcF+lmtS9Fd89QNdh9XDjnbNg==}
 
-  '@fontsource/bubbler-one@5.3.0':
-    resolution: {integrity: sha512-befZ7uzFX+ebPM2Dc18clg8Kxu4E+EPDCzOj7EFyKY3Dt7l1ghCLJNL2fkkj2MyseecBjAPlXxu1L3AEys6wlQ==}
+  '@fontsource/bubbler-one@5.3.1':
+    resolution: {integrity: sha512-MeysboQJwcsKhajxT8GJx1vFIYBOoBzADoQe5zs+8O8LaIXGewx0HZvOch5tnC3SuN2kB17NfIqs5SjbhRMjEw==}
 
-  '@fontsource/fira-code@5.3.0':
-    resolution: {integrity: sha512-EJL968RJRkakubAj/coU8pSUaeTE5UNoRjtzAr6kGiSZ3jWuN8/AKWHwym/PFUaQL1q7IL/H+EXs4358YhrTBQ==}
+  '@fontsource/fira-code@5.3.1':
+    resolution: {integrity: sha512-8wNl/W7XnXCLCK7NP53+Va3MMfiyrynTX9Zqx08U3GRYmVpZgXM5lCFdFM/9cfsHJ/b8tIpSVzKnch502O7cBQ==}
 
-  '@fontsource/ibm-plex-sans@5.3.0':
-    resolution: {integrity: sha512-CbE4CbbEEZJX860XyUiRpsksXIQR8Rp2XDva2VO53NJox9tVNtusrysd2x5YkUEY3ErQ66W1IiiQL8/wihhw5w==}
+  '@fontsource/ibm-plex-sans@5.3.1':
+    resolution: {integrity: sha512-hoPG0UApEs3Ih291ylTaf0nRsX8XJOC6xixDJrjyycEUtsNaEG7u4d2YSljBtxfeMtyBJYITGZXq2ssa1J4nQA==}
 
   '@humanwhocodes/momoa@2.0.4':
     resolution: {integrity: sha512-RE815I4arJFtt+FVeU1Tgp9/Xvecacji8w/V6XtXsWWH/wz/eNkNbhb+ny/+PlVZjV0rxQpRSQKNKE3lcktHEA==}
@@ -5282,11 +5282,11 @@ snapshots:
 
   '@fastify/busboy@3.2.2': {}
 
-  '@fontsource/bubbler-one@5.3.0': {}
+  '@fontsource/bubbler-one@5.3.1': {}
 
-  '@fontsource/fira-code@5.3.0': {}
+  '@fontsource/fira-code@5.3.1': {}
 
-  '@fontsource/ibm-plex-sans@5.3.0': {}
+  '@fontsource/ibm-plex-sans@5.3.1': {}
 
   '@humanwhocodes/momoa@2.0.4': {}
 
